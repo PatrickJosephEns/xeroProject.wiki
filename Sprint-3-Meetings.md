@@ -11,7 +11,7 @@ Anthony:
 
 Week 2:
 
-Patrick:
+Patrick: Last week I was able to get the react side set up. I have the code that is needed to fetch the data from the api and now just have to link it all up. We missed a class this week due to the Easter holidays so feel like I need to catch up a bit to keep on track.   
 
 
 
