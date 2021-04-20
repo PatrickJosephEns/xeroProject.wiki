@@ -8,6 +8,6 @@ Anthony:
 Meeting 2
 
 Patrick:
-I was finally able to pull the data from the backend using react. I got this done at the start of the week and am not getting the project ready to work on sorting this data into graphs ect: Have discussed with Anthony, and after he has finished with deploying to aws he will move onto creating the sql server. I am happy i was able to finish off what i started in the last sprint finally and am not on track and working on what i had planned for this sprint.   
+I was finally able to pull the data from the backend using react. I got this done at the start of the week and am now getting the project ready to work on sorting this data into graphs ect: Have discussed with Anthony, and after he has finished with deploying to aws he will move onto creating the sql server. I am happy i was able to finish off what i started in the last sprint finally and am not on track and working on what i had planned for this sprint.   
 
 Anthony:
