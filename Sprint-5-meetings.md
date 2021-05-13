@@ -8,6 +8,7 @@ Anthony:
 Meeting 2:
 
 Patrick:
+Last week i sorted out the routes on the front-end. Before I had to log into xero from the backend whereas now after getting the backend and frontend running I just have to load up the frontend and it takes you though the xero login process so that you have access to the api data. This was somthing I had been putting off but decided it needed to be done now. I am having a problim with trouble shooting the problem with not being able to pull all the different values from the api onto the frontend. It seems to only work with incoiceID and date but nothing else. I need to sort this out before i start putting the data into a graph as at the moment i am not pulling enough data to be useful. 
 
 Anthony:
 
