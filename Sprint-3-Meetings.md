@@ -6,6 +6,7 @@ This week i am working on attaching the frontend to our backend. I have already 
 
 
 Anthony:
+This week I am working on getting the app deployed using AWS. I have done some research and am trying to figure out how to use AWS and what the best instance to use is. I am not really sure how it works currently but will be looking into it more to figure it out.
 
 
 
@@ -16,3 +17,4 @@ Patrick: Last week I was able to get the react side set up. I have the code that
 
 
 Anthony:
+This week I have looked into AWS and am still slightly confused which is becoming frustrating but I got some help and have made an instance so that I can put it on a server so that I can ssh into it and can look more into how I will deploy it next sprint.
